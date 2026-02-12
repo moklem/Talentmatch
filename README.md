@@ -1,0 +1,2 @@
+This is an old prototype of mine that is scoring the relevance of an application based on the similarity to the Job description using a combination of TF-IDF-Vectorization and keyword matching.
+To run the prototype download the file and put 'streamlit run *location of talentmatch-file*' in the terminal. Then put the applications you want to rank into the correct format (see example_csv_Format.csv), paste in the job discription and upload the csv.
